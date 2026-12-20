@@ -25,9 +25,9 @@ I'm a **Frontend Web Developer** based in Mithila Municipality-2, Dhanusha, Nepa
 
 ### 📌 Featured Projects
 
-- ☕ **RoyalCafe Dhalkebar** — [Live Demo](PASTE_ROYALCAFE_LIVE_URL) | [Source Code](PASTE_ROYALCAFE_REPO_URL)  
+- ☕ **RoyalCafe Dhalkebar** — [Live Demo](https://nitishsinghn0.github.io/Royal-cafe/) | [Source Code](https://github.com/nitishsinghn0/Royal-cafe)  
   Responsive website for a cafe in Dhalkebar, Dhanusha, featuring menu categories, photo gallery, room booking, and celebration services.
-- 🏥 **Yug Pharmacy** — [Source Code](PASTE_YUG_PHARMACY_REPO_URL)  
+- 🏥 **Yug Pharmacy** —[Live Demo](https://yugpharmacy.nitishsingh0.com.np/)  [Source Code](https://github.com/nitishsinghn0/Yug-Pharmacy)  
   Web presence for a retail medical and healthcare establishment in Khayarmara-10, Mahottari.
 - 🔬 **DLDC Janakpur** — [Source Code](PASTE_DLDC_REPO_URL)  
   Information repository and web guide for Doctors Laboratory and Diagnostic Center in Janakpur.
