@@ -2,7 +2,7 @@
 
 I'm a **Frontend Web Developer** based in Mithila Municipality-2, Dhanusha, Nepal. I build clean, modern, and responsive websites for local businesses, healthcare centers, and everyday web applications.
 
-🌐 **Portfolio:** https://nitishsingh0.com.np
+🌐 **Portfolio:** https://nitishsingh0/portfolio.com.np
 
 ---
 
