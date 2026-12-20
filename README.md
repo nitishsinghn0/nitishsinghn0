@@ -33,7 +33,7 @@ I'm a **Frontend Web Developer** based in Mithila Municipality-2, Dhanusha, Nepa
   Information repository and web guide for Doctors Laboratory and Diagnostic Center in Janakpur.
 - ✅ **Task Manager App** — [Source Code](PASTE_TASK_MANAGER_REPO_URL)  
   Interactive frontend web application to create tasks and track their completion status.
-- 💼 **Personal Portfolio** — [Live Demo](https://nitishsingh0.com.np) | [Source Code](PASTE_PORTFOLIO_REPO_URL)  
+- 💼 **Personal Portfolio** — [Live Demo](https://portfolio.nitishsingh0.com.np/) | [Source Code](https://portfolio.nitishsingh0.com.np/)  
   My personal developer portfolio built with HTML5, CSS3, and JavaScript.
 
 ---
