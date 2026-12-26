@@ -29,7 +29,7 @@ I'm a **Frontend Web Developer** based in Mithila Municipality-2, Dhanusha, Nepa
   Responsive website for a cafe in Dhalkebar, Dhanusha, featuring menu categories, photo gallery, room booking, and celebration services.
 - 🏥 **Yug Pharmacy** —[Live Demo](https://yugpharmacy.nitishsingh0.com.np/)  [Source Code](https://github.com/nitishsinghn0/Yug-Pharmacy)  
   Web presence for a retail medical and healthcare establishment in Khayarmara-10, Mahottari.
-- 🔬 **DLDC Janakpur** — [Source Code](PASTE_DLDC_REPO_URL)  
+- 🔬 **DLDC Janakpur** — [Source Code](https://github.com/nitishsinghn0/DLDC)  
   Information repository and web guide for Doctors Laboratory and Diagnostic Center in Janakpur.
 - ✅ **Task Manager App** — [Source Code](PASTE_TASK_MANAGER_REPO_URL)  
   Interactive frontend web application to create tasks and track their completion status.
